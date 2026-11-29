@@ -5867,3 +5867,9 @@ timestamp,facility_id,facility_name,available_spaces,total_capacity,is_active
 2026-11-29 07:19:15,000,Division Garage,217,615,True
 2026-11-29 07:19:15,002,Grove Garage,131,404,True
 2026-11-29 07:19:15,003,Mac Ave Garage,159,243,True
+2026-11-29 15:45:29,004,Albert Avenue Garage,121,305,True
+2026-11-29 15:45:29,005,Bailey Lot,0,32,True
+2026-11-29 15:45:29,001,Charles Garage,153,683,True
+2026-11-29 15:45:29,000,Division Garage,169,615,True
+2026-11-29 15:45:29,002,Grove Garage,65,404,True
+2026-11-29 15:45:29,003,Mac Ave Garage,164,243,True
